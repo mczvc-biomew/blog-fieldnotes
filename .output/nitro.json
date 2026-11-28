@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28T07:48:30.748Z",
+  "preset": "static",
+  "framework": {
+    "name": "nuxt",
+    "version": "3.21.11"
+  },
+  "versions": {
+    "nitro": "2.13.6"
+  },
+  "commands": {
+    "preview": "npx serve public"
+  },
+  "config": {}
+}
