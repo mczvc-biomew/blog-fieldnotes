@@ -179,8 +179,8 @@ async function shareArticle() {
           <template v-for="(block, index) in post.blocks" :key="index">
             <p v-if="block.type === 'paragraph'">{{ block.text }}</p>
             <h2 v-else-if="block.type === 'heading'" :id="block.id" class="flex gap-3">
-              <span class="h-10 w-1.5 shrink-0 rounded-full bg-gradient-to-b from-amber-400 to-orange-500">
-
+              <span class="self-stretch min-h-10 w-1.5 shrink-0 rounded-full bg-gradient-to-b from-amber-400 to-orange-500">
+              
               </span>{{ block.text }}</h2>
             <blockquote v-else-if="block.type === 'quote'">“{{ block.text }}”</blockquote>
             <ul v-else-if="block.type === 'list'"><li v-for="item in block.items" :key="item">{{ item }}</li></ul>
